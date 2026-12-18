@@ -227,3 +227,30 @@ footer{margin-top:96px;background:var(--navy);color:var(--on-navy-2);padding-blo
 .how-light .stage p{color:var(--ink-2)}
 .pains .svc{gap:10px}
 .links .btn-navy{color:var(--ivory)}
+
+/* language dropdown */
+.langdd{position:relative;font-size:13.5px;font-weight:600}
+.langdd summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid var(--sand-line);border-radius:999px;color:var(--ink);min-height:40px}
+.langdd summary::-webkit-details-marker{display:none}
+.langdd summary::after{content:"▾";font-size:12px;line-height:1;color:var(--terra)}
+.langdd[open] summary{background:var(--sand)}
+.langdd summary svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6}
+.langmenu{position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--sand-line);border-radius:14px;box-shadow:0 18px 40px rgba(20,33,61,.16);padding:6px;min-width:170px;display:flex;flex-direction:column;z-index:40}
+.langmenu a,.langmenu span{padding:9px 12px;border-radius:9px;text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
+.links .langmenu a{color:var(--ink)}
+.langmenu a:hover{background:var(--sand)}
+.langmenu span{background:var(--navy);color:var(--ivory)}
+html[lang="zh"] body{font-family:var(--body),"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+
+/* legal pages */
+.legalpage{padding-block:56px 40px;max-width:860px}
+.legalpage h1{font-size:clamp(40px,5vw,60px);margin-bottom:10px}
+.lnote{margin-top:18px;background:var(--sand);border-radius:14px;padding:14px 18px;font-size:15px;color:var(--ink-2)}
+.ltoc{display:flex;flex-wrap:wrap;gap:8px 18px;margin:26px 0 10px;font-weight:600;font-size:15px}
+.ltoc a{text-decoration:none}
+.lsec{padding-top:34px;scroll-margin-top:90px}
+.lsec h2{font-size:30px;margin-bottom:14px}
+.lsec p{color:var(--ink-2);margin-bottom:12px;max-width:44em}
+.small{font-size:14px;color:var(--ink-3)}
+
+html[lang="zh"] .display em{font-style:normal}
